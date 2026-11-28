@@ -1,0 +1,16 @@
+﻿Script,Status,Runtime_Seconds,Error_Message
+01_zero_shot.py,SUCCESS,21.11,
+02_few_shot.py,SUCCESS,13.53,
+03_chain_of_thought.py,SUCCESS,29.89,
+04_instruction_based.py,SUCCESS,27.26,
+05_role_based.py,FAILED,3.53,"Traceback (most recent call last):
+  File ""C:\Users\PC\PycharmProjects\PythonProject\Project 2\05_role_based.py"", line 102, in <module>
+    model.fit(X_train, y_train)
+    ^^^^^^^^^
+AttributeError: 'tuple' object has no attribute 'fit'"
+06_prompt_chaining.py,SUCCESS,70.3,
+07_context_aware.py,SUCCESS,23.64,
+08_step_by_step.py,SUCCESS,16.99,
+09_contrative.py,SUCCESS,23.2,
+10_scenario_based.py,SUCCESS,15.46,
+first_subquestion.py,SUCCESS,24.23,

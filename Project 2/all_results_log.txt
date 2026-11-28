@@ -1,0 +1,366 @@
+
+========================= [01_zero_shot.py] - SUCCESS (21.11s) =========================
+
+=== MLP ===
+Confusion Matrix:
+ [[847 188]
+ [163 211]]
+              precision    recall  f1-score   support
+
+           0       0.84      0.82      0.83      1035
+           1       0.53      0.56      0.55       374
+
+    accuracy                           0.75      1409
+   macro avg       0.68      0.69      0.69      1409
+weighted avg       0.76      0.75      0.75      1409
+
+
+=== SVM RBF ===
+Confusion Matrix:
+ [[949  86]
+ [205 169]]
+              precision    recall  f1-score   support
+
+           0       0.82      0.92      0.87      1035
+           1       0.66      0.45      0.54       374
+
+    accuracy                           0.79      1409
+   macro avg       0.74      0.68      0.70      1409
+weighted avg       0.78      0.79      0.78      1409
+
+
+=== Random Forest ===
+Confusion Matrix:
+ [[918 117]
+ [196 178]]
+              precision    recall  f1-score   support
+
+           0       0.82      0.89      0.85      1035
+           1       0.60      0.48      0.53       374
+
+    accuracy                           0.78      1409
+   macro avg       0.71      0.68      0.69      1409
+weighted avg       0.77      0.78      0.77      1409
+
+
+=== Model Comparison ===
+        Model  Accuracy  Precision   Recall  F1-score  ROC-AUC
+          MLP  0.750887   0.528822 0.564171  0.545925 0.775386
+      SVM RBF  0.793471   0.662745 0.451872  0.537361 0.790501
+Random Forest  0.777857   0.603390 0.475936  0.532138 0.816159
+
+========================= [02_few_shot.py] - SUCCESS (13.53s) =========================
+
+========================================
+MLP
+========================================
+F1: 0.6236
+Precision: 0.5058
+Recall: 0.8128
+ROC-AUC: 0.8433
+Confusion Matrix:
+ [[738 297]
+ [ 70 304]]
+
+========================================
+RBF SVM
+========================================
+F1: 0.6155
+Precision: 0.5115
+Recall: 0.7727
+ROC-AUC: 0.8211
+Confusion Matrix:
+ [[759 276]
+ [ 85 289]]
+
+========================================
+Random Forest
+========================================
+F1: 0.5822
+Precision: 0.5485
+Recall: 0.6203
+ROC-AUC: 0.8225
+Confusion Matrix:
+ [[844 191]
+ [142 232]]
+
+========================= [03_chain_of_thought.py] - SUCCESS (29.89s) =========================
+
+===== MLP =====
+              precision    recall  f1-score   support
+
+           0       0.87      0.79      0.83      1035
+           1       0.54      0.67      0.60       374
+
+    accuracy                           0.76      1409
+   macro avg       0.70      0.73      0.71      1409
+weighted avg       0.78      0.76      0.77      1409
+
+Confusion Matrix:
+ [[817 218]
+ [122 252]]
+ROC-AUC: 0.8089
+
+===== SVM =====
+              precision    recall  f1-score   support
+
+           0       0.90      0.73      0.81      1035
+           1       0.51      0.78      0.62       374
+
+    accuracy                           0.75      1409
+   macro avg       0.71      0.76      0.72      1409
+weighted avg       0.80      0.75      0.76      1409
+
+Confusion Matrix:
+ [[760 275]
+ [ 82 292]]
+ROC-AUC: 0.8199
+
+===== Random Forest =====
+              precision    recall  f1-score   support
+
+           0       0.87      0.82      0.84      1035
+           1       0.57      0.65      0.61       374
+
+    accuracy                           0.78      1409
+   macro avg       0.72      0.74      0.73      1409
+weighted avg       0.79      0.78      0.78      1409
+
+Confusion Matrix:
+ [[853 182]
+ [132 242]]
+ROC-AUC: 0.8323
+
+===== MODEL COMPARISON =====
+               Accuracy  Precision  Recall      F1  ROC-AUC
+Model                                                      
+MLP              0.7587     0.5362  0.6738  0.5972   0.8089
+SVM              0.7466     0.5150  0.7807  0.6206   0.8199
+Random Forest    0.7771     0.5708  0.6471  0.6065   0.8323
+
+========================= [04_instruction_based.py] - SUCCESS (27.26s) =========================
+
+MLP - Confusion Matrix:
+[[886 149]
+ [179 195]]
+
+SVM - Confusion Matrix:
+[[934 101]
+ [193 181]]
+
+Random Forest - Confusion Matrix:
+[[851 184]
+ [143 231]]
+
+=== Model Comparison ===
+               Accuracy  Precision  Recall  ROC-AUC
+Model                                              
+MLP              0.7672     0.5669  0.5214   0.8110
+SVM              0.7913     0.6418  0.4840   0.7905
+Random Forest    0.7679     0.5566  0.6176   0.8206
+
+========================= [05_role_based.py] - FAILED (3.53s) =========================
+--- STDOUT ---
+
+--- STDERR (ERROR) ---
+Traceback (most recent call last):
+  File "C:\Users\PC\PycharmProjects\PythonProject\Project 2\05_role_based.py", line 102, in <module>
+    model.fit(X_train, y_train)
+    ^^^^^^^^^
+AttributeError: 'tuple' object has no attribute 'fit'
+
+
+========================= [06_prompt_chaining.py] - SUCCESS (70.3s) =========================
+
+=== MLP Confusion Matrix ===
+[[734 301]
+ [106 268]]
+
+=== SVM Confusion Matrix ===
+[[935 100]
+ [191 183]]
+
+=== Random Forest Confusion Matrix ===
+[[836 199]
+ [137 237]]
+
+=== Model Comparison ===
+        Model  Accuracy  Precision  Recall  F1-score  ROC-AUC
+          MLP    0.7111     0.4710  0.7166    0.5684   0.7838
+          SVM    0.7935     0.6466  0.4893    0.5571   0.8082
+Random Forest    0.7615     0.5436  0.6337    0.5852   0.8171
+
+========================= [07_context_aware.py] - SUCCESS (23.64s) =========================
+
+MLP Confusion Matrix:
+[[847 188]
+ [163 211]]
+
+SVM Confusion Matrix:
+[[759 276]
+ [ 85 289]]
+
+Random Forest Confusion Matrix:
+[[844 191]
+ [142 232]]
+
+=== Model Performance Comparison ===
+               Accuracy  Precision  Recall  F1-score  ROC-AUC
+Model                                                        
+MLP              0.7509     0.5288  0.5642    0.5459   0.7754
+SVM              0.7438     0.5115  0.7727    0.6155   0.8211
+Random Forest    0.7637     0.5485  0.6203    0.5822   0.8225
+
+========================= [08_step_by_step.py] - SUCCESS (16.99s) =========================
+
+MLP Confusion Matrix:
+ [[886 149]
+ [179 195]]
+
+SVC Confusion Matrix:
+ [[934 101]
+ [193 181]]
+
+Random Forest Confusion Matrix:
+ [[918 117]
+ [196 178]]
+
+========== MODEL COMPARISON ==========
+        Model  Accuracy  Precision  Recall  F1-score  ROC-AUC
+          MLP    0.7672     0.5669  0.5214    0.5432   0.8110
+          SVC    0.7913     0.6418  0.4840    0.5518   0.7905
+Random Forest    0.7779     0.6034  0.4759    0.5321   0.8162
+======================================
+
+========================= [09_contrative.py] - SUCCESS (23.2s) =========================
+
+MLP Confusion Matrix:
+[[847 188]
+ [163 211]]
+
+SVM (RBF) Confusion Matrix:
+[[934 101]
+ [193 181]]
+
+Random Forest Confusion Matrix:
+[[844 191]
+ [142 232]]
+
+=== Model Comparison ===
+        Model  Accuracy  Precision  Recall  F1-score  ROC-AUC
+          MLP    0.7509     0.5288  0.5642    0.5459   0.7754
+    SVM (RBF)    0.7913     0.6418  0.4840    0.5518   0.7905
+Random Forest    0.7637     0.5485  0.6203    0.5822   0.8225
+
+========================= [10_scenario_based.py] - SUCCESS (15.46s) =========================
+
+MLP Confusion Matrix:
+[[746 289]
+ [ 80 294]]
+
+=============================================
+MLP - Classification Report
+=============================================
+              precision    recall  f1-score   support
+
+           0       0.90      0.72      0.80      1035
+           1       0.50      0.79      0.61       374
+
+    accuracy                           0.74      1409
+   macro avg       0.70      0.75      0.71      1409
+weighted avg       0.80      0.74      0.75      1409
+
+
+SVM Confusion Matrix:
+[[759 276]
+ [ 85 289]]
+
+=============================================
+SVM - Classification Report
+=============================================
+              precision    recall  f1-score   support
+
+           0       0.90      0.73      0.81      1035
+           1       0.51      0.77      0.62       374
+
+    accuracy                           0.74      1409
+   macro avg       0.71      0.75      0.71      1409
+weighted avg       0.80      0.74      0.76      1409
+
+
+Random Forest Confusion Matrix:
+[[927 108]
+ [197 177]]
+
+=============================================
+Random Forest - Classification Report
+=============================================
+              precision    recall  f1-score   support
+
+           0       0.82      0.90      0.86      1035
+           1       0.62      0.47      0.54       374
+
+    accuracy                           0.78      1409
+   macro avg       0.72      0.68      0.70      1409
+weighted avg       0.77      0.78      0.77      1409
+
+
+MODEL COMPARISON
+===========================================================================
+        Model  Accuracy  Precision  Recall  F1-score  ROC-AUC
+          MLP    0.7381     0.5043  0.7861    0.6144   0.8375
+          SVM    0.7438     0.5115  0.7727    0.6155   0.8211
+Random Forest    0.7835     0.6211  0.4733    0.5372   0.8211
+
+========================= [first_subquestion.py] - SUCCESS (24.23s) =========================
+
+========== MLP ==========
+              precision    recall  f1-score   support
+
+           0     0.8231    0.8454    0.8341      1035
+           1     0.5376    0.4973    0.5167       374
+
+    accuracy                         0.7530      1409
+   macro avg     0.6804    0.6714    0.6754      1409
+weighted avg     0.7473    0.7530    0.7499      1409
+
+Confusion matrix:
+ [[875 160]
+ [188 186]]
+ROC-AUC: 0.7703
+
+========== SVM ==========
+              precision    recall  f1-score   support
+
+           0     0.8287    0.9024    0.8640      1035
+           1     0.6418    0.4840    0.5518       374
+
+    accuracy                         0.7913      1409
+   macro avg     0.7353    0.6932    0.7079      1409
+weighted avg     0.7791    0.7913    0.7811      1409
+
+Confusion matrix:
+ [[934 101]
+ [193 181]]
+ROC-AUC: 0.7905
+
+========== Random Forest ==========
+              precision    recall  f1-score   support
+
+           0     0.8561    0.8222    0.8388      1035
+           1     0.5566    0.6176    0.5856       374
+
+    accuracy                         0.7679      1409
+   macro avg     0.7064    0.7199    0.7122      1409
+weighted avg     0.7766    0.7679    0.7716      1409
+
+Confusion matrix:
+ [[851 184]
+ [143 231]]
+ROC-AUC: 0.8206
+
+========== MODEL COMPARISON ==========
+        Model  Accuracy  Precision  Recall  F1-score  ROC-AUC
+          MLP    0.7530     0.5376  0.4973    0.5167   0.7703
+          SVM    0.7913     0.6418  0.4840    0.5518   0.7905
+Random Forest    0.7679     0.5566  0.6176    0.5856   0.8206
