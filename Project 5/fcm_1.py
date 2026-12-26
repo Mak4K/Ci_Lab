@@ -9,7 +9,7 @@ from sklearn.metrics import (
     confusion_matrix, classification_report
 )
 
-DATA_PATH = "../churn_data.csv"
+DATA_PATH = "../DUTH/churn_data.csv"
 FEATURES = ["InternetService", "Contract", "TotalCharges"]
 TARGET = "Churn"
 RANDOM_STATE = 42
