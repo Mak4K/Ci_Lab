@@ -1,1 +1,6 @@
 .venv
+numpy
+pandas
+matplotlib
+scikit-learn
+torch
