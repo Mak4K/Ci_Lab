@@ -1,4 +1,3 @@
-
 import pathlib
 import warnings
 import numpy as np
@@ -30,9 +29,11 @@ y = df["Churn"].map({"No": 0, "Yes": 1}).astype(int)
 X["InternetService"] = X["InternetService"].map(
     {"No": 0, "DSL": 1, "Fiber optic": 2}
 )
+
 X["Contract"] = X["Contract"].map(
     {"Month-to-month": 0, "One year": 1, "Two year": 2}
 )
+
 X["TotalCharges"] = pd.to_numeric(X["TotalCharges"], errors="coerce")
 
 X_train, X_test, y_train, y_test = train_test_split(
